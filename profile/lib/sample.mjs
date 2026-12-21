@@ -1,5 +1,5 @@
 // Plausible fake data so the cards can be drawn before the first fetch.
-import { rng } from './svg.mjs';
+import { rng } from './core.mjs';
 
 export function sampleData() {
   const r = rng('sample');
