@@ -2,101 +2,101 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
-    <img src="profile/cards/header-dark.svg" alt="Regis Ngansop: Full-stack developer &amp; founder of Softly Design" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg?v=cb03b4e3">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg?v=8589183d">
+    <img src="profile/cards/header-dark.svg?v=cb03b4e3" alt="Regis Ngansop: Full-stack developer &amp; founder of Softly Design" width="100%">
   </picture>
 </p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg">
-    <img src="profile/cards/about-dark.svg" alt="About me as a git log: feat: Fooko, the all-in-one platform for African communities; feat: IMMForms, IRCC-ready forms from a single magic link; ship: NZCALL, dues follow-up with masked browser calls; learn: AI agents, MCP and Claude Code in production; init: founded Softly Design in Ottawa" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg?v=157ea2b0">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg?v=ad6fb7ce">
+    <img src="profile/cards/about-dark.svg?v=157ea2b0" alt="About me as a git log: feat: Fooko, the all-in-one platform for African communities; feat: IMMForms, IRCC-ready forms from a single magic link; ship: NZCALL, dues follow-up with masked browser calls; learn: AI agents, MCP and Claude Code in production; init: founded Softly Design in Ottawa" width="100%">
   </picture>
 </p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg">
-    <img src="profile/cards/stack-dark.svg" alt="Tech stack: Python, Django, FastAPI, React, Next.js, TypeScript, Node.js, NestJS, Tailwind, PostgreSQL, Prisma, Supabase, Stripe, Docker, WordPress, Claude" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg?v=bcb444b5">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg?v=3b641243">
+    <img src="profile/cards/stack-dark.svg?v=bcb444b5" alt="Tech stack: Python, Django, FastAPI, React, Next.js, TypeScript, Node.js, NestJS, Tailwind, PostgreSQL, Prisma, Supabase, Stripe, Docker, WordPress, Claude" width="100%">
   </picture>
 </p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-    <img src="profile/cards/stats-dark.svg" alt="GitHub stats" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=91a3195b">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg?v=2f085e2e">
+    <img src="profile/cards/stats-dark.svg?v=91a3195b" alt="GitHub stats" width="49%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-    <img src="profile/cards/languages-dark.svg" alt="Top languages" width="49%">
-  </picture>
-</p>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-    <img src="profile/cards/streak-dark.svg" alt="Contribution graph for the last year with current and longest streak" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=edc3bff7">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg?v=0afdf2ba">
+    <img src="profile/cards/languages-dark.svg?v=edc3bff7" alt="Top languages" width="49%">
   </picture>
 </p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg">
-    <img src="profile/cards/projects-dark.svg" alt="Selected work" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=e7c9307e">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg?v=983f42ea">
+    <img src="profile/cards/streak-dark.svg?v=e7c9307e" alt="Contribution graph for the last year with current and longest streak" width="100%">
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg?v=11bef7b9">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg?v=374e9ec8">
+    <img src="profile/cards/projects-dark.svg?v=11bef7b9" alt="Selected work" width="100%">
   </picture>
 </p>
 <p align="center">
   <a href="https://www.fooko.ca"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg">
-    <img src="profile/cards/project-1-dark.svg" alt="Fooko: All-in-one platform for African communities in Canada: members, dues, community insurance (RPN, DDI) and Stripe + Interac payments." width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg?v=cb33c63d">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg?v=e5cfd17d">
+    <img src="profile/cards/project-1-dark.svg?v=cb33c63d" alt="Fooko: All-in-one platform for African communities in Canada: members, dues, community insurance (RPN, DDI) and Stripe + Interac payments." width="49%">
   </picture></a>
   <a href="https://www.immforms.ca"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg">
-    <img src="profile/cards/project-2-dark.svg" alt="IMMForms: Magic-link intake for immigration consultants: clients answer dynamic questionnaires, the app fills official IMM PDFs for IRCC." width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg?v=c654a784">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg?v=92990fbe">
+    <img src="profile/cards/project-2-dark.svg?v=c654a784" alt="IMMForms: Magic-link intake for immigration consultants: clients answer dynamic questionnaires, the app fills official IMM PDFs for IRCC." width="49%">
   </picture></a>
 </p>
 <p align="center">
   <a href="https://www.nzcall.ca"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
-    <img src="profile/cards/project-3-dark.svg" alt="NZCALL: Keeps an association's member base current: arrears-ranked call queue, masked browser calls, reminders and reconciled balances." width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg?v=05f5918a">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg?v=092991ae">
+    <img src="profile/cards/project-3-dark.svg?v=05f5918a" alt="NZCALL: Keeps an association's member base current: arrears-ranked call queue, masked browser calls, reminders and reconciled balances." width="49%">
   </picture></a>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg">
-    <img src="profile/cards/project-4-dark.svg" alt="Praktis: Mobile app to practice speaking a language every day: AI voice models, scheduled reminders, recorded takes and a progress curve." width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg?v=313264ea">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg?v=568694f7">
+    <img src="profile/cards/project-4-dark.svg?v=313264ea" alt="Praktis: Mobile app to practice speaking a language every day: AI voice models, scheduled reminders, recorded takes and a progress curve." width="49%">
   </picture>
 </p>
 <p align="center">
   <a href="https://www.softlydesign.com"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg">
-    <img src="profile/cards/link-1-dark.svg" alt="Website: softlydesign.com" width="23%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg?v=b35ab72a">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg?v=48e33d55">
+    <img src="profile/cards/link-1-dark.svg?v=b35ab72a" alt="Website: softlydesign.com" width="23%">
   </picture></a>
   <a href="https://www.linkedin.com/company/soflydesign/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg">
-    <img src="profile/cards/link-2-dark.svg" alt="LinkedIn: Softly Design" width="23%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg?v=acf84fb9">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg?v=cd384e44">
+    <img src="profile/cards/link-2-dark.svg?v=acf84fb9" alt="LinkedIn: Softly Design" width="23%">
   </picture></a>
   <a href="https://www.tiktok.com/@ngansop.miguel"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg">
-    <img src="profile/cards/link-3-dark.svg" alt="TikTok: @ngansop.miguel" width="23%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg?v=83065f87">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg?v=c713aa94">
+    <img src="profile/cards/link-3-dark.svg?v=83065f87" alt="TikTok: @ngansop.miguel" width="23%">
   </picture></a>
   <a href="mailto:contact@softlydesign.com"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg">
-    <img src="profile/cards/link-4-dark.svg" alt="Email: contact@softlydesign.com" width="23%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg?v=a837517e">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg?v=6579779e">
+    <img src="profile/cards/link-4-dark.svg?v=a837517e" alt="Email: contact@softlydesign.com" width="23%">
   </picture></a>
 </p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg">
-    <img src="profile/cards/footer-dark.svg" alt="git push origin main. Everything up-to-date." width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg?v=155807e3">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg?v=9ab02607">
+    <img src="profile/cards/footer-dark.svg?v=155807e3" alt="git push origin main. Everything up-to-date." width="100%">
   </picture>
 </p>
