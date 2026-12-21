@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 import * as cards from './lib/cards.mjs';
 import { sampleData } from './lib/sample.mjs';
 
@@ -30,16 +31,22 @@ const jobs = [
   ...links.map((l, i) => [`link-${i + 1}`, (c) => cards.link(c, l, i)]),
   ['footer', (c) => cards.footer(c)],
 ];
+// A content hash on each image URL, so GitHub's image cache shows new cards at once.
+const ver = {};
 for (const mode of ['dark', 'light']) {
   const ctx = { cfg, data, t: cfg.theme[mode], mode };
-  for (const [name, fn] of jobs) fs.writeFileSync(path.join(out, `${name}-${mode}.svg`), await fn(ctx));
+  for (const [name, fn] of jobs) {
+    const svg = await fn(ctx);
+    fs.writeFileSync(path.join(out, `${name}-${mode}.svg`), svg);
+    ver[`${name}-${mode}`] = createHash('sha1').update(svg).digest('hex').slice(0, 8);
+  }
 }
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const pic = (name, alt, width) => `<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/${name}-light.svg">
-    <img src="profile/cards/${name}-dark.svg" alt="${esc(alt)}" width="${width}">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg?v=${ver[`${name}-dark`]}">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/${name}-light.svg?v=${ver[`${name}-light`]}">
+    <img src="profile/cards/${name}-dark.svg?v=${ver[`${name}-dark`]}" alt="${esc(alt)}" width="${width}">
   </picture>`;
 const linked = (url, inner) => (url ? `<a href="${esc(url)}">${inner}</a>` : inner);
 const row = (...items) => `<p align="center">\n  ${items.join('\n  ')}\n</p>\n`;
