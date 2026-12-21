@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="66" viewBox="0 0 200 66" role="img" aria-label="Email : à compléter">
+<style>
+  text{font-family:ui-monospace, 'SF Mono', SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#F5EFE8}
+  .t2{fill:#9C92AA} .ac{fill:#FF7A1A} .ac2{fill:#FFC247} .ok{fill:#3DDC97}
+  .fade{opacity:0;animation:fade .5s ease-out forwards}
+  .pop{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.2,.9,.3,1.4) forwards}
+  .rise{opacity:0;animation:rise .6s ease-out forwards}
+  .grow{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1s cubic-bezier(.3,.8,.3,1) forwards}
+  .blink{animation:blink 1s steps(1) infinite}
+  .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}
+  @keyframes fade{to{opacity:1}}
+  @keyframes pop{0%{opacity:0;transform:scale(.2)}100%{opacity:1;transform:scale(1)}}
+  @keyframes rise{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:translateY(0)}}
+  @keyframes grow{to{transform:scaleX(1)}}
+  @keyframes blink{50%{opacity:0}}
+  @keyframes pulse{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+  @media (prefers-reduced-motion:reduce){.fade,.pop,.rise,.grow,.blink,.type{animation:none!important;opacity:1!important;transform:none!important}.pulse{display:none}}
+  
+</style>
+<rect x="0.5" y="0.5" width="199" height="65" rx="14" fill="#0C0A10" stroke="#2B2433"/>
+
+
+<g transform="translate(18 21) scale(1)"><path d="M2 5h20v14H2V5zm2 2v.4l8 5.2 8-5.2V7H4zm16 2.8-8 5.2-8-5.2V17h16V9.8z" fill="#FF7A1A"/></g>
+<text x="54" y="31" font-size="13" font-weight="700">Email</text>
+<text x="54" y="49" font-size="11" class="t2">à compléter</text>
+<text x="184" y="31" font-size="13" class="ac" text-anchor="end">↗</text>
+</svg>

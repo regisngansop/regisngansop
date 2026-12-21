@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="262" viewBox="0 0 840 262" role="img" aria-label="À propos, façon git log : feat: Fooko : la gestion d'associations, version WordPress ; feat: IMMForms : dossiers IRCC prêts via magic link ; learn: agents IA, MCP et Claude Code au quotidien ; share: tutos IA &amp; dev pour la tech francophone ; init: première ligne de code, jamais arrêté depuis">
+<style>
+  text{font-family:ui-monospace, 'SF Mono', SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#21150F}
+  .t2{fill:#7B6656} .ac{fill:#E25C00} .ac2{fill:#B87A00} .ok{fill:#0E9F63}
+  .fade{opacity:0;animation:fade .5s ease-out forwards}
+  .pop{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.2,.9,.3,1.4) forwards}
+  .rise{opacity:0;animation:rise .6s ease-out forwards}
+  .grow{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1s cubic-bezier(.3,.8,.3,1) forwards}
+  .blink{animation:blink 1s steps(1) infinite}
+  .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}
+  @keyframes fade{to{opacity:1}}
+  @keyframes pop{0%{opacity:0;transform:scale(.2)}100%{opacity:1;transform:scale(1)}}
+  @keyframes rise{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:translateY(0)}}
+  @keyframes grow{to{transform:scaleX(1)}}
+  @keyframes blink{50%{opacity:0}}
+  @keyframes pulse{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+  @media (prefers-reduced-motion:reduce){.fade,.pop,.rise,.grow,.blink,.type{animation:none!important;opacity:1!important;transform:none!important}.pulse{display:none}}
+  @keyframes growY{to{transform:scaleY(1)}}
+</style>
+<rect x="0.5" y="0.5" width="839" height="261" rx="14" fill="#FFFBF6" stroke="#F0D9C0"/>
+<g>
+    <circle cx="22" cy="20" r="5" fill="#FF5F57"/><circle cx="40" cy="20" r="5" fill="#FEBC2E"/><circle cx="58" cy="20" r="5" fill="#28C840"/>
+    <text x="78" y="24.5" font-size="12" class="t2">~/regisngansop/about</text>
+    <line x1="0" y1="40" x2="840" y2="40" stroke="#F0D9C0"/>
+  </g>
+
+<text x="28" y="66" font-size="13"><tspan class="ok">regis@dev</tspan><tspan class="t2"> ~ </tspan><tspan class="ac">$</tspan></text><clipPath id="c10"><rect class="type" x="137.2" y="53" width="199" height="19.5" style="transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1s steps(25) 0s forwards"/></clipPath>
+<text x="137.2" y="66" font-size="13" class="" clip-path="url(#c10)">git log --graph --oneline</text>
+<line class="grow" style="animation-delay:.8s;transform-origin:top;transform:scaleY(0);animation-name:growY" x1="40" y1="88" x2="40" y2="216" stroke="#F0D9C0" stroke-width="2"/>
+<g class="rise" style="animation-delay:0.90s">
+  <circle cx="40" cy="88" r="5.5" fill="#FFFBF6" stroke="#E25C00" stroke-width="2.5"/>
+  <text x="58" y="92" font-size="13"><tspan class="ac2">4ab2a3b</tspan><tspan class="ac2"> (HEAD → main)</tspan> <tspan fill="#E25C00" font-weight="700">feat:</tspan> Fooko : la gestion d'associations, version WordPress</text>
+  <text x="812" y="92" font-size="12" class="t2" text-anchor="end">aujourd'hui</text>
+</g>
+<g class="rise" style="animation-delay:1.15s">
+  <circle cx="40" cy="120" r="5.5" fill="#FFFBF6" stroke="#E25C00" stroke-width="2.5"/>
+  <text x="58" y="124" font-size="13"><tspan class="ac2">a454171</tspan> <tspan fill="#E25C00" font-weight="700">feat:</tspan> IMMForms : dossiers IRCC prêts via magic link</text>
+  <text x="812" y="124" font-size="12" class="t2" text-anchor="end">cette semaine</text>
+</g>
+<g class="rise" style="animation-delay:1.40s">
+  <circle cx="40" cy="152" r="5.5" fill="#FFFBF6" stroke="#B87A00" stroke-width="2.5"/>
+  <text x="58" y="156" font-size="13"><tspan class="ac2">7202983</tspan> <tspan fill="#B87A00" font-weight="700">learn:</tspan> agents IA, MCP et Claude Code au quotidien</text>
+  <text x="812" y="156" font-size="12" class="t2" text-anchor="end">en continu</text>
+</g>
+<g class="rise" style="animation-delay:1.65s">
+  <circle cx="40" cy="184" r="5.5" fill="#FFFBF6" stroke="#0E9F63" stroke-width="2.5"/>
+  <text x="58" y="188" font-size="13"><tspan class="ac2">e493cbd</tspan> <tspan fill="#0E9F63" font-weight="700">share:</tspan> tutos IA &amp; dev pour la tech francophone</text>
+  <text x="812" y="188" font-size="12" class="t2" text-anchor="end">chaque semaine</text>
+</g>
+<g class="rise" style="animation-delay:1.90s">
+  <circle cx="40" cy="216" r="5.5" fill="#FFFBF6" stroke="#7B6656" stroke-width="2.5"/>
+  <text x="58" y="220" font-size="13"><tspan class="ac2">f2307d0</tspan> <tspan fill="#7B6656" font-weight="700">init:</tspan> première ligne de code, jamais arrêté depuis</text>
+  <text x="812" y="220" font-size="12" class="t2" text-anchor="end">jour 1</text>
+</g>
+</svg>

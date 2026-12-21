@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="210" viewBox="0 0 412 210" role="img" aria-label="Fooko WP : SaaS de gestion pour associations communautaires : membres, cotisations, rôles et espace membre React dans WordPress. Langage : PHP.">
+<style>
+  text{font-family:ui-monospace, 'SF Mono', SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#21150F}
+  .t2{fill:#7B6656} .ac{fill:#E25C00} .ac2{fill:#B87A00} .ok{fill:#0E9F63}
+  .fade{opacity:0;animation:fade .5s ease-out forwards}
+  .pop{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.2,.9,.3,1.4) forwards}
+  .rise{opacity:0;animation:rise .6s ease-out forwards}
+  .grow{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1s cubic-bezier(.3,.8,.3,1) forwards}
+  .blink{animation:blink 1s steps(1) infinite}
+  .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}
+  @keyframes fade{to{opacity:1}}
+  @keyframes pop{0%{opacity:0;transform:scale(.2)}100%{opacity:1;transform:scale(1)}}
+  @keyframes rise{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:translateY(0)}}
+  @keyframes grow{to{transform:scaleX(1)}}
+  @keyframes blink{50%{opacity:0}}
+  @keyframes pulse{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+  @media (prefers-reduced-motion:reduce){.fade,.pop,.rise,.grow,.blink,.type{animation:none!important;opacity:1!important;transform:none!important}.pulse{display:none}}
+  
+</style>
+<rect x="0.5" y="0.5" width="411" height="209" rx="14" fill="#FFFBF6" stroke="#F0D9C0"/>
+<g>
+    <circle cx="22" cy="20" r="5" fill="#FF5F57"/><circle cx="40" cy="20" r="5" fill="#FEBC2E"/><circle cx="58" cy="20" r="5" fill="#28C840"/>
+    <text x="78" y="24.5" font-size="12" class="t2">~/projects/fooko-wp</text>
+    <line x1="0" y1="40" x2="412" y2="40" stroke="#F0D9C0"/>
+  </g>
+
+<g class="rise" style="animation-delay:0.30s">
+  <text x="28" y="78" font-size="18" font-weight="700">Fooko WP</text>
+  <rect x="273.6" y="62" width="110.39999999999999" height="22" rx="11" fill="none" stroke="#B87A00"/>
+  <text x="328.8" y="77" font-size="11" text-anchor="middle" fill="#B87A00">privé · client</text>
+  <text x="28" y="110" font-size="12.5" class="t2">SaaS de gestion pour associations</text><text x="28" y="129" font-size="12.5" class="t2">communautaires : membres, cotisations, rôles et</text><text x="28" y="148" font-size="12.5" class="t2">espace membre React dans WordPress.</text>
+  <circle cx="34" cy="183" r="5" fill="#E25C00"/>
+  <text x="46" y="187" font-size="12">PHP</text>
+  <text x="384" y="187" font-size="11.5" class="ac" text-anchor="end">#saas  #wordpress  #react</text>
+</g>
+</svg>

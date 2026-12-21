@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="300" viewBox="0 0 412 300" role="img" aria-label="Langages les plus utilisés : TypeScript 92%, JavaScript 5%, CSS 3%, Shell 1%">
+<style>
+  text{font-family:ui-monospace, 'SF Mono', SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#F5EFE8}
+  .t2{fill:#9C92AA} .ac{fill:#FF7A1A} .ac2{fill:#FFC247} .ok{fill:#3DDC97}
+  .fade{opacity:0;animation:fade .5s ease-out forwards}
+  .pop{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.2,.9,.3,1.4) forwards}
+  .rise{opacity:0;animation:rise .6s ease-out forwards}
+  .grow{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1s cubic-bezier(.3,.8,.3,1) forwards}
+  .blink{animation:blink 1s steps(1) infinite}
+  .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}
+  @keyframes fade{to{opacity:1}}
+  @keyframes pop{0%{opacity:0;transform:scale(.2)}100%{opacity:1;transform:scale(1)}}
+  @keyframes rise{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:translateY(0)}}
+  @keyframes grow{to{transform:scaleX(1)}}
+  @keyframes blink{50%{opacity:0}}
+  @keyframes pulse{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+  @media (prefers-reduced-motion:reduce){.fade,.pop,.rise,.grow,.blink,.type{animation:none!important;opacity:1!important;transform:none!important}.pulse{display:none}}
+  
+</style>
+<rect x="0.5" y="0.5" width="411" height="299" rx="14" fill="#0C0A10" stroke="#2B2433"/>
+<g>
+    <circle cx="22" cy="20" r="5" fill="#FF5F57"/><circle cx="40" cy="20" r="5" fill="#FEBC2E"/><circle cx="58" cy="20" r="5" fill="#28C840"/>
+    <text x="78" y="24.5" font-size="12" class="t2">~/languages</text>
+    <line x1="0" y1="40" x2="412" y2="40" stroke="#2B2433"/>
+  </g>
+<text x="28" y="64" font-size="13"><tspan class="ok">regis</tspan><tspan class="t2"> ~ </tspan><tspan class="ac">$</tspan></text><clipPath id="c5"><rect class="type" x="106" y="51" width="90" height="19.5" style="transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 0.44s steps(11) 0s forwards"/></clipPath>
+<text x="106" y="64" font-size="13" class="" clip-path="url(#c5)">langs --top</text>
+<g class="grow" style="animation-delay:.6s"><rect x="28.0" y="80" width="324.1" height="12" rx="3" fill="#FF7A1A"/><rect x="354.1" y="80" width="15.1" height="12" rx="3" fill="#FFC247"/><rect x="371.2" y="80" width="8.1" height="12" rx="3" fill="#FF4F6D"/><rect x="381.3" y="80" width="1.0" height="12" rx="3" fill="#8B7CFF"/></g>
+<g class="fade" style="animation-delay:1.10s">
+  <rect x="28" y="116" width="11" height="11" rx="3" fill="#FF7A1A"/>
+  <text x="48" y="126" font-size="12.5">TypeScript</text>
+  <text x="384" y="126" font-size="12.5" class="t2" text-anchor="end">91.6%</text>
+</g>
+<g class="fade" style="animation-delay:1.20s">
+  <rect x="28" y="143" width="11" height="11" rx="3" fill="#FFC247"/>
+  <text x="48" y="153" font-size="12.5">JavaScript</text>
+  <text x="384" y="153" font-size="12.5" class="t2" text-anchor="end">4.8%</text>
+</g>
+<g class="fade" style="animation-delay:1.30s">
+  <rect x="28" y="170" width="11" height="11" rx="3" fill="#FF4F6D"/>
+  <text x="48" y="180" font-size="12.5">CSS</text>
+  <text x="384" y="180" font-size="12.5" class="t2" text-anchor="end">2.8%</text>
+</g>
+<g class="fade" style="animation-delay:1.40s">
+  <rect x="28" y="197" width="11" height="11" rx="3" fill="#8B7CFF"/>
+  <text x="48" y="207" font-size="12.5">Shell</text>
+  <text x="384" y="207" font-size="12.5" class="t2" text-anchor="end">0.8%</text>
+</g>
+</svg>

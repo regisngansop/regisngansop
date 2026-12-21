@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="300" viewBox="0 0 412 300" role="img" aria-label="Statistiques GitHub : Contributions (12 mois) 1339, Commits 1338, Pull requests 1, Issues 0, Repos 3, Étoiles reçues 0">
+<style>
+  text{font-family:ui-monospace, 'SF Mono', SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#21150F}
+  .t2{fill:#7B6656} .ac{fill:#E25C00} .ac2{fill:#B87A00} .ok{fill:#0E9F63}
+  .fade{opacity:0;animation:fade .5s ease-out forwards}
+  .pop{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.2,.9,.3,1.4) forwards}
+  .rise{opacity:0;animation:rise .6s ease-out forwards}
+  .grow{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1s cubic-bezier(.3,.8,.3,1) forwards}
+  .blink{animation:blink 1s steps(1) infinite}
+  .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}
+  @keyframes fade{to{opacity:1}}
+  @keyframes pop{0%{opacity:0;transform:scale(.2)}100%{opacity:1;transform:scale(1)}}
+  @keyframes rise{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:translateY(0)}}
+  @keyframes grow{to{transform:scaleX(1)}}
+  @keyframes blink{50%{opacity:0}}
+  @keyframes pulse{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+  @media (prefers-reduced-motion:reduce){.fade,.pop,.rise,.grow,.blink,.type{animation:none!important;opacity:1!important;transform:none!important}.pulse{display:none}}
+  
+</style>
+<rect x="0.5" y="0.5" width="411" height="299" rx="14" fill="#FFFBF6" stroke="#F0D9C0"/>
+<g>
+    <circle cx="22" cy="20" r="5" fill="#FF5F57"/><circle cx="40" cy="20" r="5" fill="#FEBC2E"/><circle cx="58" cy="20" r="5" fill="#28C840"/>
+    <text x="78" y="24.5" font-size="12" class="t2">~/stats</text>
+    <line x1="0" y1="40" x2="412" y2="40" stroke="#F0D9C0"/>
+  </g>
+<text x="28" y="64" font-size="13"><tspan class="ok">regis</tspan><tspan class="t2"> ~ </tspan><tspan class="ac">$</tspan></text><clipPath id="c12"><rect class="type" x="106" y="51" width="67" height="19.5" style="transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 0.32s steps(8) 0s forwards"/></clipPath>
+<text x="106" y="64" font-size="13" class="" clip-path="url(#c12)">gh stats</text>
+<g class="fade" style="animation-delay:0.70s">
+  <text x="28" y="92" font-size="12.5" class="t2">Contributions (12 mois)</text>
+  <text x="384" y="92" font-size="15" font-weight="700" class="ac" text-anchor="end">1 339</text>
+  <rect x="28" y="100" width="356" height="4" rx="2" fill="#FFF2E3"/>
+  <rect class="grow" style="animation-delay:0.70s" x="28" y="100" width="356.0" height="4" rx="2" fill="#E25C00"/>
+</g>
+<g class="fade" style="animation-delay:0.82s">
+  <text x="28" y="125" font-size="12.5" class="t2">Commits</text>
+  <text x="384" y="125" font-size="15" font-weight="700" class="ac" text-anchor="end">1 338</text>
+  <rect x="28" y="133" width="356" height="4" rx="2" fill="#FFF2E3"/>
+  <rect class="grow" style="animation-delay:0.82s" x="28" y="133" width="356.0" height="4" rx="2" fill="#E25C00"/>
+</g>
+<g class="fade" style="animation-delay:0.94s">
+  <text x="28" y="158" font-size="12.5" class="t2">Pull requests</text>
+  <text x="384" y="158" font-size="15" font-weight="700" class="ac" text-anchor="end">1</text>
+  <rect x="28" y="166" width="356" height="4" rx="2" fill="#FFF2E3"/>
+  <rect class="grow" style="animation-delay:0.94s" x="28" y="166" width="34.3" height="4" rx="2" fill="#E25C00"/>
+</g>
+<g class="fade" style="animation-delay:1.06s">
+  <text x="28" y="191" font-size="12.5" class="t2">Issues</text>
+  <text x="384" y="191" font-size="15" font-weight="700" class="ac" text-anchor="end">0</text>
+  <rect x="28" y="199" width="356" height="4" rx="2" fill="#FFF2E3"/>
+  <rect class="grow" style="animation-delay:1.06s" x="28" y="199" width="4.0" height="4" rx="2" fill="#E25C00"/>
+</g>
+<g class="fade" style="animation-delay:1.18s">
+  <text x="28" y="224" font-size="12.5" class="t2">Repos</text>
+  <text x="384" y="224" font-size="15" font-weight="700" class="ac" text-anchor="end">3</text>
+  <rect x="28" y="232" width="356" height="4" rx="2" fill="#FFF2E3"/>
+  <rect class="grow" style="animation-delay:1.18s" x="28" y="232" width="68.5" height="4" rx="2" fill="#E25C00"/>
+</g>
+<g class="fade" style="animation-delay:1.30s">
+  <text x="28" y="257" font-size="12.5" class="t2">Étoiles reçues</text>
+  <text x="384" y="257" font-size="15" font-weight="700" class="ac" text-anchor="end">0</text>
+  <rect x="28" y="265" width="356" height="4" rx="2" fill="#FFF2E3"/>
+  <rect class="grow" style="animation-delay:1.30s" x="28" y="265" width="4.0" height="4" rx="2" fill="#E25C00"/>
+</g>
+</svg>
