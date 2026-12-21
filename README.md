@@ -28,9 +28,9 @@
     <img src="profile/cards/stats-dark.svg?v=91a3195b" alt="GitHub stats" width="49%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=edc3bff7">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg?v=0afdf2ba">
-    <img src="profile/cards/languages-dark.svg?v=edc3bff7" alt="Top languages" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=5183b12c">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg?v=48c912e4">
+    <img src="profile/cards/languages-dark.svg?v=5183b12c" alt="Top languages" width="49%">
   </picture>
 </p>
 <p align="center">
