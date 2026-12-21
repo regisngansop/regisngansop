@@ -1,0 +1,88 @@
+{
+  "username": "regisngansop",
+  "pixelName": "REGIS",
+  "fullName": "Regis Ngansop",
+  "role": "Développeur full-stack · SaaS & IA",
+  "tagline": "Je transforme des process métier en apps qui tournent.",
+  "location": "Canada · Cameroun",
+  "status": "Ouvert aux missions freelance",
+  "about": [
+    { "type": "feat",  "message": "Fooko : la gestion d'associations, version WordPress", "date": "aujourd'hui" },
+    { "type": "feat",  "message": "IMMForms : dossiers IRCC prêts via magic link", "date": "cette semaine" },
+    { "type": "learn", "message": "agents IA, MCP et Claude Code au quotidien", "date": "en continu" },
+    { "type": "share", "message": "tutos IA & dev pour la tech francophone", "date": "chaque semaine" },
+    { "type": "init",  "message": "première ligne de code, jamais arrêté depuis", "date": "jour 1" }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Next.js", "icon": "siNextdotjs" },
+    { "name": "Vite", "icon": "siVite" },
+    { "name": "Tailwind", "icon": "siTailwindcss" },
+    { "name": "shadcn/ui", "icon": "siShadcnui" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "NestJS", "icon": "siNestjs" },
+    { "name": "Prisma", "icon": "siPrisma" },
+    { "name": "PostgreSQL", "icon": "siPostgresql" },
+    { "name": "PHP", "icon": "siPhp" },
+    { "name": "WordPress", "icon": "siWordpress" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "Railway", "icon": "siRailway" },
+    { "name": "Stripe", "icon": "siStripe" },
+    { "name": "Claude", "icon": "siClaude" }
+  ],
+  "projects": [
+    {
+      "name": "Fooko WP",
+      "repo": "fooko-wp",
+      "private": true,
+      "description": "SaaS de gestion pour associations communautaires : membres, cotisations, rôles et espace membre React dans WordPress.",
+      "language": "PHP",
+      "tags": ["saas", "wordpress", "react"]
+    },
+    {
+      "name": "IMMForms",
+      "repo": "immflow-pro",
+      "private": true,
+      "description": "Collecte par magic link pour consultants en immigration : formulaires clients transformés en PDF IMM prêts pour IRCC.",
+      "language": "TypeScript",
+      "tags": ["nestjs", "multi-tenant", "pdf"]
+    },
+    {
+      "name": "Fefies",
+      "repo": "fefies-app",
+      "private": true,
+      "description": "PWA mobile-first de contributions mensuelles pour une communauté : Stripe, Interac, suivi des jalons et notifications.",
+      "language": "TypeScript",
+      "tags": ["pwa", "stripe", "monorepo"]
+    },
+    {
+      "name": "book-to-skill",
+      "repo": "book-to-skill",
+      "private": false,
+      "description": "Transforme un livre technique en PDF en skill Claude Code, pour apprendre et coder avec le livre à côté.",
+      "language": "Python",
+      "tags": ["claude-code", "ai", "fork"]
+    }
+  ],
+  "links": [
+    { "label": "TikTok", "handle": "@ngansop.miguel", "url": "https://www.tiktok.com/@ngansop.miguel", "icon": "siTiktok" },
+    { "label": "GitHub", "handle": "regisngansop", "url": "https://github.com/regisngansop", "icon": "siGithub" },
+    { "label": "LinkedIn", "handle": "à compléter", "url": "https://www.linkedin.com/", "icon": "linkedin" },
+    { "label": "Email", "handle": "à compléter", "url": "mailto:", "icon": "mail" }
+  ],
+  "theme": {
+    "dark": {
+      "bg": "#0C0A10", "panel": "#15121C", "border": "#2B2433",
+      "text": "#F5EFE8", "text2": "#9C92AA", "accent": "#FF7A1A", "accent2": "#FFC247", "ok": "#3DDC97",
+      "levels": ["#1B1723", "#4A2412", "#8F3B0E", "#E2620F", "#FFB347"],
+      "langs": ["#FF7A1A", "#FFC247", "#FF4F6D", "#8B7CFF", "#3DDC97", "#6B6478"]
+    },
+    "light": {
+      "bg": "#FFFBF6", "panel": "#FFF2E3", "border": "#F0D9C0",
+      "text": "#21150F", "text2": "#7B6656", "accent": "#E25C00", "accent2": "#B87A00", "ok": "#0E9F63",
+      "levels": ["#F4E8DA", "#FFD2A6", "#FF9F55", "#E86A10", "#9A3D00"],
+      "langs": ["#E25C00", "#C98A00", "#D7264A", "#5B4BDB", "#0E9F63", "#A89A8C"]
+    }
+  }
+}
