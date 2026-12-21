@@ -2,85 +2,88 @@
   "username": "regisngansop",
   "pixelName": "REGIS",
   "fullName": "Regis Ngansop",
-  "role": "Développeur full-stack · SaaS & IA",
-  "tagline": "Je transforme des process métier en apps qui tournent.",
-  "location": "Canada · Cameroun",
-  "status": "Ouvert aux missions freelance",
+  "role": "Full-stack developer & founder of Softly Design",
+  "tagline": "I turn messy community and business workflows into software people actually use.",
+  "location": "Ottawa, Canada",
+  "status": "Open to freelance work",
   "about": [
-    { "type": "feat",  "message": "Fooko : la gestion d'associations, version WordPress", "date": "aujourd'hui" },
-    { "type": "feat",  "message": "IMMForms : dossiers IRCC prêts via magic link", "date": "cette semaine" },
-    { "type": "learn", "message": "agents IA, MCP et Claude Code au quotidien", "date": "en continu" },
-    { "type": "share", "message": "tutos IA & dev pour la tech francophone", "date": "chaque semaine" },
-    { "type": "init",  "message": "première ligne de code, jamais arrêté depuis", "date": "jour 1" }
+    { "type": "feat", "message": "Fooko, the all-in-one platform for African communities", "date": "now" },
+    { "type": "feat", "message": "IMMForms, IRCC-ready forms from a single magic link", "date": "this month" },
+    { "type": "ship", "message": "NZCALL, dues follow-up with masked browser calls", "date": "recently" },
+    { "type": "learn", "message": "AI agents, MCP and Claude Code in production", "date": "every day" },
+    { "type": "init", "message": "founded Softly Design in Ottawa", "date": "day one" }
   ],
   "stack": [
-    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "Django", "icon": "siDjango" },
+    { "name": "FastAPI", "icon": "siFastapi" },
     { "name": "React", "icon": "siReact" },
     { "name": "Next.js", "icon": "siNextdotjs" },
-    { "name": "Vite", "icon": "siVite" },
-    { "name": "Tailwind", "icon": "siTailwindcss" },
-    { "name": "shadcn/ui", "icon": "siShadcnui" },
+    { "name": "TypeScript", "icon": "siTypescript" },
     { "name": "Node.js", "icon": "siNodedotjs" },
     { "name": "NestJS", "icon": "siNestjs" },
-    { "name": "Prisma", "icon": "siPrisma" },
+    { "name": "Tailwind", "icon": "siTailwindcss" },
     { "name": "PostgreSQL", "icon": "siPostgresql" },
-    { "name": "PHP", "icon": "siPhp" },
-    { "name": "WordPress", "icon": "siWordpress" },
-    { "name": "Docker", "icon": "siDocker" },
-    { "name": "Railway", "icon": "siRailway" },
+    { "name": "Prisma", "icon": "siPrisma" },
+    { "name": "Supabase", "icon": "siSupabase" },
     { "name": "Stripe", "icon": "siStripe" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "WordPress", "icon": "siWordpress" },
     { "name": "Claude", "icon": "siClaude" }
   ],
   "projects": [
     {
-      "name": "Fooko WP",
-      "repo": "fooko-wp",
+      "name": "Fooko",
+      "repo": "fooko",
+      "url": "https://www.fooko.ca",
       "private": true,
-      "description": "SaaS de gestion pour associations communautaires : membres, cotisations, rôles et espace membre React dans WordPress.",
-      "language": "PHP",
-      "tags": ["saas", "wordpress", "react"]
+      "description": "All-in-one platform for African communities in Canada: members, dues, community insurance (RPN, DDI) and Stripe + Interac payments.",
+      "language": "TypeScript",
+      "tags": ["next.js", "prisma", "stripe"]
     },
     {
       "name": "IMMForms",
-      "repo": "immflow-pro",
+      "repo": "immforms",
+      "url": "https://www.immforms.ca",
       "private": true,
-      "description": "Collecte par magic link pour consultants en immigration : formulaires clients transformés en PDF IMM prêts pour IRCC.",
+      "description": "Magic-link intake for immigration consultants: clients answer dynamic questionnaires, the app fills official IMM PDFs for IRCC.",
       "language": "TypeScript",
       "tags": ["nestjs", "multi-tenant", "pdf"]
     },
     {
-      "name": "Fefies",
-      "repo": "fefies-app",
+      "name": "NZCALL",
+      "repo": "nzcall",
+      "url": "https://www.nzcall.ca",
       "private": true,
-      "description": "PWA mobile-first de contributions mensuelles pour une communauté : Stripe, Interac, suivi des jalons et notifications.",
+      "description": "Keeps an association's member base current: arrears-ranked call queue, masked browser calls, reminders and reconciled balances.",
       "language": "TypeScript",
-      "tags": ["pwa", "stripe", "monorepo"]
+      "tags": ["voip", "sms", "saas"]
     },
     {
-      "name": "book-to-skill",
-      "repo": "book-to-skill",
-      "private": false,
-      "description": "Transforme un livre technique en PDF en skill Claude Code, pour apprendre et coder avec le livre à côté.",
-      "language": "Python",
-      "tags": ["claude-code", "ai", "fork"]
+      "name": "Praktis",
+      "repo": "praktis",
+      "private": true,
+      "description": "Mobile app to practice speaking a language every day: AI voice models, scheduled reminders, recorded takes and a progress curve.",
+      "language": "TypeScript",
+      "tags": ["expo", "react-native", "ai-tts"]
     }
   ],
   "links": [
+    { "label": "Website", "handle": "softlydesign.com", "url": "https://www.softlydesign.com", "icon": "globe" },
+    { "label": "LinkedIn", "handle": "Softly Design", "url": "https://www.linkedin.com/company/soflydesign/", "icon": "linkedin" },
     { "label": "TikTok", "handle": "@ngansop.miguel", "url": "https://www.tiktok.com/@ngansop.miguel", "icon": "siTiktok" },
-    { "label": "GitHub", "handle": "regisngansop", "url": "https://github.com/regisngansop", "icon": "siGithub" },
-    { "label": "LinkedIn", "handle": "à compléter", "url": "https://www.linkedin.com/", "icon": "linkedin" },
-    { "label": "Email", "handle": "à compléter", "url": "mailto:", "icon": "mail" }
+    { "label": "Email", "handle": "contact@softlydesign.com", "url": "mailto:contact@softlydesign.com", "icon": "mail" }
   ],
   "theme": {
     "dark": {
       "bg": "#0C0A10", "panel": "#15121C", "border": "#2B2433",
-      "text": "#F5EFE8", "text2": "#9C92AA", "accent": "#FF7A1A", "accent2": "#FFC247", "ok": "#3DDC97",
+      "text": "#F5EFE8", "text2": "#9C92AA", "accent": "#FF7A1A", "accent2": "#FFC247", "ok": "#3DDC97", "gold": "#FFD166",
       "levels": ["#1B1723", "#4A2412", "#8F3B0E", "#E2620F", "#FFB347"],
       "langs": ["#FF7A1A", "#FFC247", "#FF4F6D", "#8B7CFF", "#3DDC97", "#6B6478"]
     },
     "light": {
       "bg": "#FFFBF6", "panel": "#FFF2E3", "border": "#F0D9C0",
-      "text": "#21150F", "text2": "#7B6656", "accent": "#E25C00", "accent2": "#B87A00", "ok": "#0E9F63",
+      "text": "#21150F", "text2": "#7B6656", "accent": "#E25C00", "accent2": "#B87A00", "ok": "#0E9F63", "gold": "#D99A00",
       "levels": ["#F4E8DA", "#FFD2A6", "#FF9F55", "#E86A10", "#9A3D00"],
       "langs": ["#E25C00", "#C98A00", "#D7264A", "#5B4BDB", "#0E9F63", "#A89A8C"]
     }
