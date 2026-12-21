@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="262" viewBox="0 0 840 262" role="img" aria-label="À propos, façon git log : feat: Fooko : la gestion d'associations, version WordPress ; feat: IMMForms : dossiers IRCC prêts via magic link ; learn: agents IA, MCP et Claude Code au quotidien ; share: tutos IA &amp; dev pour la tech francophone ; init: première ligne de code, jamais arrêté depuis">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="262" viewBox="0 0 840 262" role="img" aria-label="À propos, façon git log : feat: Fooko, the all-in-one platform for African communities ; feat: IMMForms, IRCC-ready forms from a single magic link ; ship: NZCALL, dues follow-up with masked browser calls ; learn: AI agents, MCP and Claude Code in production ; init: founded Softly Design in Ottawa">
 <style>
   text{font-family:ui-monospace, 'SF Mono', SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#F5EFE8}
   .t2{fill:#9C92AA} .ac{fill:#FF7A1A} .ac2{fill:#FFC247} .ok{fill:#3DDC97}
@@ -29,27 +29,27 @@
 <line class="grow" style="animation-delay:.8s;transform-origin:top;transform:scaleY(0);animation-name:growY" x1="40" y1="88" x2="40" y2="216" stroke="#2B2433" stroke-width="2"/>
 <g class="rise" style="animation-delay:0.90s">
   <circle cx="40" cy="88" r="5.5" fill="#0C0A10" stroke="#FF7A1A" stroke-width="2.5"/>
-  <text x="58" y="92" font-size="13"><tspan class="ac2">4ab2a3b</tspan><tspan class="ac2"> (HEAD → main)</tspan> <tspan fill="#FF7A1A" font-weight="700">feat:</tspan> Fooko : la gestion d'associations, version WordPress</text>
-  <text x="812" y="92" font-size="12" class="t2" text-anchor="end">aujourd'hui</text>
+  <text x="58" y="92" font-size="13"><tspan class="ac2">40b1fff</tspan><tspan class="ac2"> (HEAD → main)</tspan> <tspan fill="#FF7A1A" font-weight="700">feat:</tspan> Fooko, the all-in-one platform for African communities</text>
+  <text x="812" y="92" font-size="12" class="t2" text-anchor="end">now</text>
 </g>
 <g class="rise" style="animation-delay:1.15s">
   <circle cx="40" cy="120" r="5.5" fill="#0C0A10" stroke="#FF7A1A" stroke-width="2.5"/>
-  <text x="58" y="124" font-size="13"><tspan class="ac2">a454171</tspan> <tspan fill="#FF7A1A" font-weight="700">feat:</tspan> IMMForms : dossiers IRCC prêts via magic link</text>
-  <text x="812" y="124" font-size="12" class="t2" text-anchor="end">cette semaine</text>
+  <text x="58" y="124" font-size="13"><tspan class="ac2">d2700d3</tspan> <tspan fill="#FF7A1A" font-weight="700">feat:</tspan> IMMForms, IRCC-ready forms from a single magic link</text>
+  <text x="812" y="124" font-size="12" class="t2" text-anchor="end">this month</text>
 </g>
 <g class="rise" style="animation-delay:1.40s">
-  <circle cx="40" cy="152" r="5.5" fill="#0C0A10" stroke="#FFC247" stroke-width="2.5"/>
-  <text x="58" y="156" font-size="13"><tspan class="ac2">7202983</tspan> <tspan fill="#FFC247" font-weight="700">learn:</tspan> agents IA, MCP et Claude Code au quotidien</text>
-  <text x="812" y="156" font-size="12" class="t2" text-anchor="end">en continu</text>
+  <circle cx="40" cy="152" r="5.5" fill="#0C0A10" stroke="#FF7A1A" stroke-width="2.5"/>
+  <text x="58" y="156" font-size="13"><tspan class="ac2">1d44f90</tspan> <tspan fill="#FF7A1A" font-weight="700">ship:</tspan> NZCALL, dues follow-up with masked browser calls</text>
+  <text x="812" y="156" font-size="12" class="t2" text-anchor="end">recently</text>
 </g>
 <g class="rise" style="animation-delay:1.65s">
-  <circle cx="40" cy="184" r="5.5" fill="#0C0A10" stroke="#3DDC97" stroke-width="2.5"/>
-  <text x="58" y="188" font-size="13"><tspan class="ac2">e493cbd</tspan> <tspan fill="#3DDC97" font-weight="700">share:</tspan> tutos IA &amp; dev pour la tech francophone</text>
-  <text x="812" y="188" font-size="12" class="t2" text-anchor="end">chaque semaine</text>
+  <circle cx="40" cy="184" r="5.5" fill="#0C0A10" stroke="#FFC247" stroke-width="2.5"/>
+  <text x="58" y="188" font-size="13"><tspan class="ac2">ca284df</tspan> <tspan fill="#FFC247" font-weight="700">learn:</tspan> AI agents, MCP and Claude Code in production</text>
+  <text x="812" y="188" font-size="12" class="t2" text-anchor="end">every day</text>
 </g>
 <g class="rise" style="animation-delay:1.90s">
   <circle cx="40" cy="216" r="5.5" fill="#0C0A10" stroke="#9C92AA" stroke-width="2.5"/>
-  <text x="58" y="220" font-size="13"><tspan class="ac2">f2307d0</tspan> <tspan fill="#9C92AA" font-weight="700">init:</tspan> première ligne de code, jamais arrêté depuis</text>
-  <text x="812" y="220" font-size="12" class="t2" text-anchor="end">jour 1</text>
+  <text x="58" y="220" font-size="13"><tspan class="ac2">0a030f5</tspan> <tspan fill="#9C92AA" font-weight="700">init:</tspan> founded Softly Design in Ottawa</text>
+  <text x="812" y="220" font-size="12" class="t2" text-anchor="end">day one</text>
 </g>
 </svg>

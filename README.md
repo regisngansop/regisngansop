@@ -4,21 +4,21 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
-    <img src="profile/cards/header-dark.svg" alt="Regis Ngansop: Développeur full-stack · SaaS &amp; IA" width="100%">
+    <img src="profile/cards/header-dark.svg" alt="Regis Ngansop: Full-stack developer &amp; founder of Softly Design" width="100%">
   </picture>
 </p>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg">
-    <img src="profile/cards/about-dark.svg" alt="About me as a git log: feat: Fooko : la gestion d'associations, version WordPress; feat: IMMForms : dossiers IRCC prêts via magic link; learn: agents IA, MCP et Claude Code au quotidien; share: tutos IA &amp; dev pour la tech francophone; init: première ligne de code, jamais arrêté depuis" width="100%">
+    <img src="profile/cards/about-dark.svg" alt="About me as a git log: feat: Fooko, the all-in-one platform for African communities; feat: IMMForms, IRCC-ready forms from a single magic link; ship: NZCALL, dues follow-up with masked browser calls; learn: AI agents, MCP and Claude Code in production; init: founded Softly Design in Ottawa" width="100%">
   </picture>
 </p>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg">
-    <img src="profile/cards/stack-dark.svg" alt="Tech stack: TypeScript, React, Next.js, Vite, Tailwind, shadcn/ui, Node.js, NestJS, Prisma, PostgreSQL, PHP, WordPress, Docker, Railway, Stripe, Claude" width="100%">
+    <img src="profile/cards/stack-dark.svg" alt="Tech stack: Python, Django, FastAPI, React, Next.js, TypeScript, Node.js, NestJS, Tailwind, PostgreSQL, Prisma, Supabase, Stripe, Docker, WordPress, Claude" width="100%">
   </picture>
 </p>
 <p align="center">
@@ -48,49 +48,49 @@
   </picture>
 </p>
 <p align="center">
-  <picture>
+  <a href="https://www.fooko.ca"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg">
-    <img src="profile/cards/project-1-dark.svg" alt="Fooko WP: SaaS de gestion pour associations communautaires : membres, cotisations, rôles et espace membre React dans WordPress." width="49%">
-  </picture>
-  <picture>
+    <img src="profile/cards/project-1-dark.svg" alt="Fooko: All-in-one platform for African communities in Canada: members, dues, community insurance (RPN, DDI) and Stripe + Interac payments." width="49%">
+  </picture></a>
+  <a href="https://www.immforms.ca"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg">
-    <img src="profile/cards/project-2-dark.svg" alt="IMMForms: Collecte par magic link pour consultants en immigration : formulaires clients transformés en PDF IMM prêts pour IRCC." width="49%">
-  </picture>
+    <img src="profile/cards/project-2-dark.svg" alt="IMMForms: Magic-link intake for immigration consultants: clients answer dynamic questionnaires, the app fills official IMM PDFs for IRCC." width="49%">
+  </picture></a>
 </p>
 <p align="center">
-  <picture>
+  <a href="https://www.nzcall.ca"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
-    <img src="profile/cards/project-3-dark.svg" alt="Fefies: PWA mobile-first de contributions mensuelles pour une communauté : Stripe, Interac, suivi des jalons et notifications." width="49%">
-  </picture>
-  <a href="https://github.com/regisngansop/book-to-skill"><picture>
+    <img src="profile/cards/project-3-dark.svg" alt="NZCALL: Keeps an association's member base current: arrears-ranked call queue, masked browser calls, reminders and reconciled balances." width="49%">
+  </picture></a>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg">
-    <img src="profile/cards/project-4-dark.svg" alt="book-to-skill: Transforme un livre technique en PDF en skill Claude Code, pour apprendre et coder avec le livre à côté." width="49%">
-  </picture></a>
+    <img src="profile/cards/project-4-dark.svg" alt="Praktis: Mobile app to practice speaking a language every day: AI voice models, scheduled reminders, recorded takes and a progress curve." width="49%">
+  </picture>
 </p>
 <p align="center">
-  <a href="https://www.tiktok.com/@ngansop.miguel"><picture>
+  <a href="https://www.softlydesign.com"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg">
-    <img src="profile/cards/link-1-dark.svg" alt="TikTok: @ngansop.miguel" width="23%">
+    <img src="profile/cards/link-1-dark.svg" alt="Website: softlydesign.com" width="23%">
   </picture></a>
-  <a href="https://github.com/regisngansop"><picture>
+  <a href="https://www.linkedin.com/company/soflydesign/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg">
-    <img src="profile/cards/link-2-dark.svg" alt="GitHub: regisngansop" width="23%">
+    <img src="profile/cards/link-2-dark.svg" alt="LinkedIn: Softly Design" width="23%">
   </picture></a>
-  <a href="https://www.linkedin.com/"><picture>
+  <a href="https://www.tiktok.com/@ngansop.miguel"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg">
-    <img src="profile/cards/link-3-dark.svg" alt="LinkedIn: à compléter" width="23%">
+    <img src="profile/cards/link-3-dark.svg" alt="TikTok: @ngansop.miguel" width="23%">
   </picture></a>
-  <a href="mailto:"><picture>
+  <a href="mailto:contact@softlydesign.com"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg">
-    <img src="profile/cards/link-4-dark.svg" alt="Email: à compléter" width="23%">
+    <img src="profile/cards/link-4-dark.svg" alt="Email: contact@softlydesign.com" width="23%">
   </picture></a>
 </p>
 <p align="center">
