@@ -3,14 +3,18 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Cartes SVG animées du profil GitHub de regisngansop",
+  "description": "Animated SVG cards for the regisngansop GitHub profile",
   "scripts": {
     "fetch": "node profile/fetch.mjs",
     "render": "node profile/render.mjs",
     "build": "node profile/fetch.mjs && node profile/render.mjs"
   },
   "dependencies": {
-    "simple-icons": "16.41.0"
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
   },
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  }
 }
