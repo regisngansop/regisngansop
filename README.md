@@ -35,9 +35,9 @@
 </p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=00460913">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg?v=a72b6a88">
-    <img src="profile/cards/streak-dark.svg?v=00460913" alt="Contribution graph for the last year with current and longest streak" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=c043f9b0">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg?v=bd7f77b0">
+    <img src="profile/cards/streak-dark.svg?v=c043f9b0" alt="Contribution graph for the last year with current and longest streak" width="100%">
   </picture>
 </p>
 <p align="center">
