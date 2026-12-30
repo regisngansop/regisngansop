@@ -23,21 +23,21 @@
 </p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=34ab3f09">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg?v=d97cc75d">
-    <img src="profile/cards/stats-dark.svg?v=34ab3f09" alt="GitHub stats" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=67ba0d2d">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg?v=01a48114">
+    <img src="profile/cards/stats-dark.svg?v=67ba0d2d" alt="GitHub stats" width="49%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=5183b12c">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg?v=48c912e4">
-    <img src="profile/cards/languages-dark.svg?v=5183b12c" alt="Top languages" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=efff46ac">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg?v=9365e2f0">
+    <img src="profile/cards/languages-dark.svg?v=efff46ac" alt="Top languages" width="49%">
   </picture>
 </p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=2947ce03">
-    <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg?v=687dc3df">
-    <img src="profile/cards/streak-dark.svg?v=2947ce03" alt="Contribution graph for the last year with current and longest streak" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=295f773b">
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg?v=42204fec">
+    <img src="profile/cards/streak-dark.svg?v=295f773b" alt="Contribution graph for the last year with current and longest streak" width="100%">
   </picture>
 </p>
 <p align="center">
